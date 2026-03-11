@@ -1,0 +1,14 @@
+{
+  "extensionName": {
+    "message": "LateNight - The Dynamic Browser theme",
+    "description": "Name of the extension."
+  },
+  "extensionDescription": {
+    "message": "Animated pixel art theme. Seamless video background. Enjoy.",
+    "description": "Description of the extension."
+  },
+  "extensionAuthor": {
+    "message": "figuring out how things work",
+    "description": "Still haven't done yet!!"
+  }
+}
